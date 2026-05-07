@@ -1,0 +1,881 @@
+[
+    {
+        "id": 1,
+        "name": "Font Awesome",
+        "description": "A popular icon library used in UI design, offering hundreds of easily customizable icons with CSS.",
+        "image": "https://cdn-icons-png.flaticon.com/512/10336/10336618.png",
+        "category": [
+            "Frontend",
+            "General"
+        ],
+        "type": "Snippet",
+        "tags": [
+            "icons",
+            "UI",
+            "CSS",
+            "library"
+        ],
+        "price": 0,
+        "url": "https://fontawesome.com"
+    },
+    {
+        "id": 2,
+        "name": "Regex Generator",
+        "description": "Quickly generate regular expressions for pattern matching.",
+        "image": "https://cdn-icons-png.flaticon.com/512/10336/10336618.png",
+        "category": [
+            "Frontend",
+            "Backend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "regex",
+            "generator",
+            "pattern"
+        ],
+        "price": 0,
+        "url": "https://regex101.com"
+    },
+    {
+        "id": 3,
+        "name": "JSON Formatter",
+        "description": "Format and beautify JSON data for readability.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend",
+            "General"
+        ],
+        "type": "Formatter",
+        "tags": [
+            "json",
+            "formatter",
+            "beautify"
+        ],
+        "price": 0,
+        "url": "https://jsonformatter.org"
+    },
+    {
+        "id": 4,
+        "name": "Color Picker",
+        "description": "Pick and copy beautiful color values with ease.",
+        "image": "https://cdn-icons-png.flaticon.com/512/103/103344.png",
+        "category": [
+            "Frontend",
+            "Mobile"
+        ],
+        "type": "Picker",
+        "tags": [
+            "color",
+            "picker",
+            "design"
+        ],
+        "price": 0,
+        "url": "https://coolors.co"
+    },
+    {
+        "id": 5,
+        "name": "Unit Converter",
+        "description": "Convert between different measurement units quickly.",
+        "image": "https://cdn-icons-png.flaticon.com/512/711/711769.png",
+        "category": [
+            "General"
+        ],
+        "type": "Converter",
+        "tags": [
+            "unit",
+            "converter",
+            "measurement"
+        ],
+        "price": 0,
+        "url": "https://unitconverters.net"
+    },
+    {
+        "id": 6,
+        "name": "CSS Minifier",
+        "description": "Minify CSS files to reduce file size for faster loading.",
+        "image": "https://cdn-icons-png.flaticon.com/512/919/919825.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Formatter",
+        "tags": [
+            "css",
+            "minify",
+            "compress"
+        ],
+        "price": 0,
+        "url": "https://cssminifier.com"
+    },
+    {
+        "id": 7,
+        "name": "HTML Validator",
+        "description": "Check HTML code for errors and compliance with standards.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Validator",
+        "tags": [
+            "html",
+            "validator",
+            "check"
+        ],
+        "price": 0,
+        "url": "https://validator.w3.org"
+    },
+    {
+        "id": 8,
+        "name": "JSON Validator",
+        "description": "Validate JSON syntax to ensure data integrity.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend",
+            "General"
+        ],
+        "type": "Validator",
+        "tags": [
+            "json",
+            "validator",
+            "syntax"
+        ],
+        "price": 0,
+        "url": "https://jsonlint.com"
+    },
+    {
+        "id": 9,
+        "name": "Lorem Ipsum Generator",
+        "description": "Generate placeholder text for your designs and content.",
+        "image": "https://cdn-icons-png.flaticon.com/512/2921/2921222.png",
+        "category": [
+            "General"
+        ],
+        "type": "Generator",
+        "tags": [
+            "lorem",
+            "ipsum",
+            "placeholder",
+            "text"
+        ],
+        "price": 0,
+        "url": "https://www.lipsum.com"
+    },
+    {
+        "id": 10,
+        "name": "SVG to PNG Converter",
+        "description": "Convert SVG images to PNG format quickly.",
+        "image": "https://cdn-icons-png.flaticon.com/512/732/732228.png",
+        "category": [
+            "Frontend",
+            "General"
+        ],
+        "type": "Converter",
+        "tags": [
+            "svg",
+            "png",
+            "convert",
+            "image"
+        ],
+        "price": 0,
+        "url": "https://svgtopng.com"
+    },
+    {
+        "id": 11,
+        "name": "Regex Pal",
+        "description": "Interactive regex tester and debugger.",
+        "image": "https://cdn-icons-png.flaticon.com/512/10336/10336618.png",
+        "category": [
+            "Frontend",
+            "Backend"
+        ],
+        "type": "Validator",
+        "tags": [
+            "regex",
+            "test",
+            "debug"
+        ],
+        "price": 0,
+        "url": "https://regexpal.com"
+    },
+    {
+        "id": 12,
+        "name": "WebP Converter",
+        "description": "Convert images to WebP format for optimized web use.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend",
+            "General"
+        ],
+        "type": "Converter",
+        "tags": [
+            "webp",
+            "image",
+            "convert"
+        ],
+        "price": 0,
+        "url": "https://webp-converter.com"
+    },
+    {
+        "id": 13,
+        "name": "Base64 Image Encoder",
+        "description": "Encode images to Base64 strings for embedding.",
+        "image": "https://cdn-icons-png.flaticon.com/512/2921/2921222.png",
+        "category": [
+            "Frontend",
+            "Backend"
+        ],
+        "type": "Converter",
+        "tags": [
+            "base64",
+            "image",
+            "encode"
+        ],
+        "price": 0,
+        "url": "https://www.base64-image.de"
+    },
+    {
+        "id": 14,
+        "name": "Markdown Editor",
+        "description": "Write and preview Markdown text in real-time.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend",
+            "General"
+        ],
+        "type": "Editor",
+        "tags": [
+            "markdown",
+            "editor",
+            "preview"
+        ],
+        "price": 0,
+        "url": "https://stackedit.io"
+    },
+    {
+        "id": 15,
+        "name": "Color Contrast Checker",
+        "description": "Check color contrast for accessibility compliance.",
+        "image": "https://cdn-icons-png.flaticon.com/512/103/103344.png",
+        "category": [
+            "Frontend",
+            "General"
+        ],
+        "type": "Validator",
+        "tags": [
+            "color",
+            "contrast",
+            "accessibility"
+        ],
+        "price": 0,
+        "url": "https://webaim.org/resources/contrastchecker/"
+    },
+    {
+        "id": 16,
+        "name": "URL Encoder/Decoder",
+        "description": "Encode and decode URLs safely.",
+        "image": "https://cdn-icons-png.flaticon.com/512/2921/2921222.png",
+        "category": [
+            "Backend",
+            "General"
+        ],
+        "type": "Converter",
+        "tags": [
+            "url",
+            "encode",
+            "decode"
+        ],
+        "price": 0,
+        "url": "https://www.urlencoder.org"
+    },
+    {
+        "id": 17,
+        "name": "JSON Formatter & Validator",
+        "description": "Format and validate JSON data online.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Formatter",
+        "tags": [
+            "json",
+            "format",
+            "validate"
+        ],
+        "price": 0,
+        "url": "https://jsonformatter.curiousconcept.com"
+    },
+    {
+        "id": 18,
+        "name": "JavaScript Minifier",
+        "description": "Minify your JavaScript files for better performance.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Formatter",
+        "tags": [
+            "javascript",
+            "minify",
+            "compress"
+        ],
+        "price": 0,
+        "url": "https://javascript-minifier.com"
+    },
+    {
+        "id": 19,
+        "name": "CSS Lint",
+        "description": "Analyze CSS code for errors and best practices.",
+        "image": "https://cdn-icons-png.flaticon.com/512/919/919825.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Validator",
+        "tags": [
+            "css",
+            "lint",
+            "validate"
+        ],
+        "price": 0,
+        "url": "https://csslint.net"
+    },
+    {
+        "id": 20,
+        "name": "HTML Validator",
+        "description": "Check HTML code for standards compliance and errors.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Validator",
+        "tags": [
+            "html",
+            "validate",
+            "check"
+        ],
+        "price": 0,
+        "url": "https://validator.w3.org"
+    },
+    {
+        "id": 21,
+        "name": "JSON Schema Generator",
+        "description": "Create JSON schemas from sample JSON data.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "json",
+            "schema",
+            "generator"
+        ],
+        "price": 0,
+        "url": "https://jsonschema.net"
+    },
+    {
+        "id": 22,
+        "name": "Regex Tester",
+        "description": "Test and debug regular expressions online.",
+        "image": "https://cdn-icons-png.flaticon.com/512/10336/10336618.png",
+        "category": [
+            "Frontend",
+            "Backend"
+        ],
+        "type": "Validator",
+        "tags": [
+            "regex",
+            "test",
+            "debug"
+        ],
+        "price": 0,
+        "url": "https://regex101.com"
+    },
+    {
+        "id": 23,
+        "name": "Online JS Beautifier",
+        "description": "Format and beautify your JavaScript code.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Formatter",
+        "tags": [
+            "javascript",
+            "beautify",
+            "format"
+        ],
+        "price": 0,
+        "url": "https://beautifier.io"
+    },
+    {
+        "id": 24,
+        "name": "SVG Editor",
+        "description": "Create and edit SVG graphics online.",
+        "image": "https://cdn-icons-png.flaticon.com/512/732/732228.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Editor",
+        "tags": [
+            "svg",
+            "editor",
+            "graphics"
+        ],
+        "price": 0,
+        "url": "https://vectr.com"
+    },
+    {
+        "id": 25,
+        "name": "JSON Diff",
+        "description": "Compare two JSON objects and highlight differences.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend",
+            "General"
+        ],
+        "type": "Utility",
+        "tags": [
+            "json",
+            "diff",
+            "compare"
+        ],
+        "price": 0,
+        "url": "https://jsondiff.com"
+    },
+    {
+        "id": 26,
+        "name": "HTML to JSX",
+        "description": "Convert HTML code to React JSX format.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Converter",
+        "tags": [
+            "html",
+            "jsx",
+            "react",
+            "convert"
+        ],
+        "price": 0,
+        "url": "https://magic.reactjs.net/htmltojsx.htm"
+    },
+    {
+        "id": 27,
+        "name": "CSS Gradient Generator",
+        "description": "Create beautiful CSS gradients easily.",
+        "image": "https://cdn-icons-png.flaticon.com/512/103/103344.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "css",
+            "gradient",
+            "generator",
+            "design"
+        ],
+        "price": 0,
+        "url": "https://cssgradient.io"
+    },
+    {
+        "id": 28,
+        "name": "Base64 Encoder",
+        "description": "Encode text or files into Base64 format.",
+        "image": "https://cdn-icons-png.flaticon.com/512/2921/2921222.png",
+        "category": [
+            "Backend",
+            "General"
+        ],
+        "type": "Converter",
+        "tags": [
+            "base64",
+            "encode",
+            "text",
+            "file"
+        ],
+        "price": 0,
+        "url": "https://www.base64encode.org"
+    },
+    {
+        "id": 29,
+        "name": "Color Palette Generator",
+        "description": "Generate harmonious color palettes for your projects.",
+        "image": "https://cdn-icons-png.flaticon.com/512/103/103344.png",
+        "category": [
+            "Frontend",
+            "Design"
+        ],
+        "type": "Generator",
+        "tags": [
+            "color",
+            "palette",
+            "generator",
+            "design"
+        ],
+        "price": 0,
+        "url": "https://coolors.co"
+    },
+    {
+        "id": 30,
+        "name": "JSON to CSV Converter",
+        "description": "Convert JSON data to CSV format.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Converter",
+        "tags": [
+            "json",
+            "csv",
+            "convert"
+        ],
+        "price": 0,
+        "url": "https://json-csv.com"
+    },
+    {
+        "id": 31,
+        "name": "HTML to Markdown",
+        "description": "Convert HTML content to Markdown format.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend",
+            "General"
+        ],
+        "type": "Converter",
+        "tags": [
+            "html",
+            "markdown",
+            "convert"
+        ],
+        "price": 0,
+        "url": "https://domchristie.github.io/turndown"
+    },
+    {
+        "id": 32,
+        "name": "JavaScript Validator",
+        "description": "Check JavaScript code for errors and warnings.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Validator",
+        "tags": [
+            "javascript",
+            "validate",
+            "lint"
+        ],
+        "price": 0,
+        "url": "https://jshint.com"
+    },
+    {
+        "id": 33,
+        "name": "JSON to XML Converter",
+        "description": "Convert JSON data into XML format.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Converter",
+        "tags": [
+            "json",
+            "xml",
+            "convert"
+        ],
+        "price": 0,
+        "url": "https://www.convertjson.com/json-to-xml.htm"
+    },
+    {
+        "id": 34,
+        "name": "SQL Formatter",
+        "description": "Format SQL queries for readability.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Formatter",
+        "tags": [
+            "sql",
+            "formatter",
+            "format"
+        ],
+        "price": 0,
+        "url": "https://sqlformat.org"
+    },
+    {
+        "id": 35,
+        "name": "Password Generator",
+        "description": "Generate secure random passwords.",
+        "image": "https://cdn-icons-png.flaticon.com/512/2921/2921222.png",
+        "category": [
+            "General"
+        ],
+        "type": "Generator",
+        "tags": [
+            "password",
+            "generator",
+            "security"
+        ],
+        "price": 0,
+        "url": "https://passwordsgenerator.net"
+    },
+    {
+        "id": 36,
+        "name": "JavaScript Obfuscator",
+        "description": "Obfuscate JavaScript code to protect source code.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Utility",
+        "tags": [
+            "javascript",
+            "obfuscate",
+            "security"
+        ],
+        "price": 0,
+        "url": "https://obfuscator.io"
+    },
+    {
+        "id": 37,
+        "name": "CSS Prefix Generator",
+        "description": "Automatically add vendor prefixes to CSS rules.",
+        "image": "https://cdn-icons-png.flaticon.com/512/919/919825.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "css",
+            "prefix",
+            "autoprefixer"
+        ],
+        "price": 0,
+        "url": "https://autoprefixer.github.io"
+    },
+    {
+        "id": 38,
+        "name": "HTTP Header Checker",
+        "description": "Check HTTP response headers from a URL.",
+        "image": "https://cdn-icons-png.flaticon.com/512/2921/2921222.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Utility",
+        "tags": [
+            "http",
+            "header",
+            "check"
+        ],
+        "price": 0,
+        "url": "https://httpstatus.io"
+    },
+    {
+        "id": 39,
+        "name": "SVG Optimizer",
+        "description": "Optimize SVG files to reduce file size.",
+        "image": "https://cdn-icons-png.flaticon.com/512/732/732228.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Utility",
+        "tags": [
+            "svg",
+            "optimize",
+            "compress"
+        ],
+        "price": 0,
+        "url": "https://jakearchibald.github.io/svgomg"
+    },
+    {
+        "id": 40,
+        "name": "CSS Grid Generator",
+        "description": "Generate CSS grid layouts visually.",
+        "image": "https://cdn-icons-png.flaticon.com/512/919/919825.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "css",
+            "grid",
+            "generator"
+        ],
+        "price": 0,
+        "url": "https://cssgrid-generator.netlify.app"
+    },
+    {
+        "id": 41,
+        "name": "JSON to YAML Converter",
+        "description": "Convert JSON data to YAML format.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Converter",
+        "tags": [
+            "json",
+            "yaml",
+            "convert"
+        ],
+        "price": 0,
+        "url": "https://www.json2yaml.com"
+    },
+    {
+        "id": 42,
+        "name": "HTML Entity Encoder",
+        "description": "Encode HTML entities to prevent code injection.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend",
+            "Backend"
+        ],
+        "type": "Converter",
+        "tags": [
+            "html",
+            "entity",
+            "encode"
+        ],
+        "price": 0,
+        "url": "https://www.freeformatter.com/html-entities.html"
+    },
+    {
+        "id": 43,
+        "name": "JavaScript to TypeScript Converter",
+        "description": "Convert JavaScript code snippets to TypeScript.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Converter",
+        "tags": [
+            "javascript",
+            "typescript",
+            "convert"
+        ],
+        "price": 0,
+        "url": "https://ts-ast-viewer.com"
+    },
+    {
+        "id": 44,
+        "name": "CSS Box Shadow Generator",
+        "description": "Generate CSS box-shadow properties visually.",
+        "image": "https://cdn-icons-png.flaticon.com/512/103/103344.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "css",
+            "box-shadow",
+            "generator"
+        ],
+        "price": 0,
+        "url": "https://css3gen.com/box-shadow/"
+    },
+    {
+        "id": 45,
+        "name": "Regex Visualizer",
+        "description": "Visualize how regular expressions work step-by-step.",
+        "image": "https://cdn-icons-png.flaticon.com/512/10336/10336618.png",
+        "category": [
+            "Frontend",
+            "Backend"
+        ],
+        "type": "Utility",
+        "tags": [
+            "regex",
+            "visualizer",
+            "debug"
+        ],
+        "price": 0,
+        "url": "https://jex.im/regulex"
+    },
+    {
+        "id": 46,
+        "name": "HTML Table Generator",
+        "description": "Create HTML tables with customizable rows and columns.",
+        "image": "https://cdn-icons-png.flaticon.com/512/888/888879.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "html",
+            "table",
+            "generator"
+        ],
+        "price": 0,
+        "url": "https://www.tablesgenerator.com/html_tables"
+    },
+    {
+        "id": 47,
+        "name": "JSON Beautifier",
+        "description": "Beautify JSON data for easier reading and debugging.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend"
+        ],
+        "type": "Formatter",
+        "tags": [
+            "json",
+            "beautify",
+            "format"
+        ],
+        "price": 0,
+        "url": "https://jsonbeautifier.org"
+    },
+    {
+        "id": 48,
+        "name": "CSS Button Generator",
+        "description": "Generate stylish CSS buttons easily.",
+        "image": "https://cdn-icons-png.flaticon.com/512/103/103344.png",
+        "category": [
+            "Frontend"
+        ],
+        "type": "Generator",
+        "tags": [
+            "css",
+            "button",
+            "generator"
+        ],
+        "price": 0,
+        "url": "https://cssbuttons.app"
+    },
+    {
+        "id": 49,
+        "name": "Base64 Decoder",
+        "description": "Decode Base64 strings back to their original form.",
+        "image": "https://cdn-icons-png.flaticon.com/512/2921/2921222.png",
+        "category": [
+            "Backend",
+            "General"
+        ],
+        "type": "Converter",
+        "tags": [
+            "base64",
+            "decode",
+            "string"
+        ],
+        "price": 0,
+        "url": "https://www.base64decode.org"
+    },
+    {
+        "id": 50,
+        "name": "JSON Editor Online",
+        "description": "Edit, format, and validate JSON data online.",
+        "image": "https://cdn-icons-png.flaticon.com/512/136/136525.png",
+        "category": [
+            "Backend",
+            "General"
+        ],
+        "type": "Editor",
+        "tags": [
+            "json",
+            "editor",
+            "format",
+            "validate"
+        ],
+        "price": 0,
+        "url": "https://jsoneditoronline.org"
+    }
+]
